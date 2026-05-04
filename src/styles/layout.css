@@ -1,0 +1,20 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE ORDER OF EXISTENCE
+ */
+.vibe-sidebar-root {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    width: auto !important;
+    max-width: 100% !important;
+}
+
+.vibe-overlay-container {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+    width: 100% !important;
+}

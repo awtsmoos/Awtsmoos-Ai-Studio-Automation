@@ -1,0 +1,46 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE RECTIFICATION OF HEADERSHIP
+ * 
+ * "The head of all is the Creator."
+ * In our UI, the header must be present but not overbearing.
+ * It has been shrunk from its previous bloated state 
+ * into a refined crown that identifies the chamber 
+ * without stealing the space meant for the holy mocks.
+ */
+
+.vibe-overlay-header {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 16px 30px !important;
+    background: rgba(255, 255, 255, 0.02) !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+.vibe-overlay-header h1 {
+    font-size: 16px !important;
+    margin: 0 !important;
+    color: var(--awtsmoos-glow) !important;
+    letter-spacing: 2px !important;
+    font-weight: 800 !important;
+}
+
+.vibe-settings-row {
+    flex: 0 0 auto !important;
+    padding: 12px 30px !important;
+    background: rgba(0,0,0,0.3) !important;
+    border-bottom: 1px solid #1a1a1a !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 15px !important;
+    font-size: 13px !important;
+    color: #999 !important;
+}
+
+.vibe-settings-row label {
+    font-weight: 500 !important;
+}

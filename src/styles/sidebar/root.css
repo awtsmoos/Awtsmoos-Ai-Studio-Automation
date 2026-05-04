@@ -1,0 +1,44 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE NATURAL ASCENT AND HUMILITY
+ * 
+ * "What is man that You are mindful of him?"
+ * In the realm of CSS, when an element is inserted into a parent, it must 
+ * respect the boundaries (Gevurah) of its container. If it forcefully sets 
+ * overflow properties on its host (`settings-items-wrapper`), it shatters 
+ * the structure designed by the original architects.
+ * 
+ * We have cleansed this file of arrogant overwrites. The `vibe-sidebar-root` 
+ * now bears `flex-shrink: 0`, preventing it from collapsing under the weight 
+ * of the surrounding tools, while sitting peacefully inside the stream of 
+ * the `.scrollable-area`.
+ */
+
+.vibe-sidebar-root {
+    display: flex !important;
+    flex-direction: column !important;
+    position: relative !important; 
+    
+    /* Gevurah: Retaining form, refusing to be crushed */
+    flex-shrink: 0 !important; 
+    
+    /* Harmonizing with the surrounding space */
+    width: calc(100% - 24px) !important;
+    margin: 12px auto 20px auto !important; 
+    
+    background: var(--awtsmoos-void) !important;
+    border: 1px solid var(--awtsmoos-glow) !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    box-sizing: border-box !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+    
+    /* A modest z-index, no longer attempting to rule above all */
+    z-index: 1 !important; 
+}
+
+/* We return the scrollable areas of the host application back to their default destiny.
+   No longer do we impose `overflow-y: auto !important;` upon them. 
+   Their true nature is preserved by the Awtsmoos. */

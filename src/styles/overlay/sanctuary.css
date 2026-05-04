@@ -1,0 +1,47 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE MEASURE OF THE HOLY
+ * 
+ * "And he measured the wall... according to the measure of a man" (Rev 21:17).
+ * To contain the Infinite, we must provide a vessel of perfect proportion.
+ * If the vessel is too large, the light shatters; if too small, 
+ * the light is hidden. 
+ * 
+ * This layout ensures that the Overlay (The Binah) is perfectly 
+ * centered, utilizing a Flexbox structure that allows the 
+ * header to stay fixed while the mocks (the sparks) flow 
+ * in their designated area.
+ */
+
+.vibe-overlay {
+    all: initial;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background: rgba(0, 0, 0, 0.95) !important;
+    backdrop-filter: blur(20px) saturate(180%) !important;
+    z-index: 2147483647 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    font-family: 'Segoe UI', system-ui, sans-serif !important;
+    color: #fff !important;
+}
+
+.vibe-overlay-content {
+    background: linear-gradient(180deg, #0a0a0a, #030303) !important;
+    border: 1px solid rgba(66, 133, 244, 0.5) !important;
+    border-radius: 24px !important;
+    width: 92vw !important;
+    max-width: 1100px !important;
+    height: 88vh !important;
+    padding: 0 !important; /* Managed by sub-containers */
+    display: flex !important;
+    flex-direction: column !important;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.8), 0 0 20px rgba(66, 133, 244, 0.2) !important;
+    overflow: hidden !important;
+}

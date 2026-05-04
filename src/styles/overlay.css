@@ -1,0 +1,78 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE RECTIFIED SANCTUARY
+ */
+
+.vibe-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.92);
+    z-index: 9999999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(8px);
+}
+
+.vibe-overlay-content {
+    background: #0d0d0d;
+    width: 90vw;
+    max-width: 900px;
+    max-height: 85vh;
+    border: 1px solid var(--awtsmoos-glow);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 60px rgba(66, 133, 244, 0.2);
+    color: white;
+}
+
+.vibe-mock-grid {
+    flex: 1;
+    overflow-y: auto;
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-right: 15px;
+}
+
+/* Scrollbar of the Void */
+.vibe-mock-grid::-webkit-scrollbar { width: 6px; }
+.vibe-mock-grid::-webkit-scrollbar-track { background: #000; }
+.vibe-mock-grid::-webkit-scrollbar-thumb { background: var(--awtsmoos-glow); border-radius: 10px; }
+
+.vibe-mock-row {
+    display: flex;
+    gap: 15px;
+    background: #151515;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #222;
+}
+
+.mock-key {
+    width: 200px;
+    height: 40px;
+}
+
+.mock-val {
+    flex: 1;
+    height: 80px;
+    min-height: 80px;
+    resize: vertical;
+}
+
+.vibe-overlay-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+}

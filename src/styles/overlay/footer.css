@@ -1,0 +1,26 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE FINAL SEAL
+ * 
+ * Malchus is the end of the descent, where the thought 
+ * becomes action. The footer contains the buttons of 
+ * 'Save' and 'Add', which seal the decrees into 
+ * the memory of the chariot.
+ */
+
+.vibe-overlay-actions {
+    flex: 0 0 auto !important;
+    padding: 20px 30px !important;
+    background: rgba(255, 255, 255, 0.01) !important;
+    border-top: 1px solid #222 !important;
+    display: flex !important;
+    justify-content: center !important;
+    gap: 15px !important;
+    box-shadow: 0 -10px 30px rgba(0,0,0,0.5) !important;
+}
+
+.vibe-overlay-actions button {
+    min-width: 180px !important;
+}

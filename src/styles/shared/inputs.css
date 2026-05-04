@@ -1,0 +1,61 @@
+/**
+ * B"H
+ * 
+ * CHAPTER: THE HOLLOW SANCTUARY
+ * 
+ * Light without a vessel is unperceivable. 
+ * The 'Input' is the Binah (Understanding) of the UI. 
+ * It takes the chaotic flow of human typing and contains 
+ * it within a defined boundary, giving it structure 
+ * so the model can eventually process it.
+ * 
+ * These inputs are dark, reflecting the 'Black Fire' 
+ * on which the 'White Fire' of the Torah was written.
+ */
+
+.vibe-input-field {
+    all: unset !important;
+    background: #000 !important;
+    border: 1px solid #222 !important;
+    color: #fff !important;
+    padding: 14px !important;
+    border-radius: 12px !important;
+    font-family: 'Consolas', 'Monaco', monospace !important;
+    font-size: 14px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    transition: border-color 0.3s, box-shadow 0.3s !important;
+}
+
+.vibe-input-field:focus {
+    border-color: var(--awtsmoos-glow) !important;
+    box-shadow: 0 0 10px rgba(66, 133, 244, 0.2), inset 0 0 5px rgba(0,0,0,0.5) !important;
+}
+
+.vibe-input-field::placeholder {
+    color: #444 !important;
+    font-style: italic !important;
+}
+
+/* Specific styling for the Mock Name field */
+.mock-key {
+    color: var(--awtsmoos-glow) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* Specific styling for the Mock Content field */
+.mock-val {
+    color: var(--awtsmoos-holy-green) !important;
+    min-height: 100px !important;
+    line-height: 1.5 !important;
+    white-space: pre-wrap !important;
+    overflow-y: auto !important;
+}
+
+/* Pruning the numeric inputs */
+input[type="number"].vibe-input-field {
+    width: 80px !important;
+    text-align: center !important;
+}
+₪₪₪_בסוף_הקוד_₪₪₪

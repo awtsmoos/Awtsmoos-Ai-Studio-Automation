@@ -1,0 +1,26 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE RADIANT PILLAR
+ */
+#awtsmoos-vibe-pillar-v2 {
+    background: var(--awtsmoos-void) !important;
+    border: 2px solid var(--awtsmoos-glow) !important;
+    border-radius: 14px !important;
+    padding: 16px !important;
+    margin: 8px 12px 16px 12px !important;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.6), 0 0 10px rgba(66, 133, 244, 0.2) !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.vibe-sidebar-stats {
+    background: rgba(255, 255, 255, 0.03) !important;
+    border-radius: 6px !important;
+    padding: 8px !important;
+    margin-bottom: 8px !important;
+    font-size: 11px !important;
+    color: #ccc !important;
+    border: 1px solid rgba(255,255,255,0.05) !important;
+}

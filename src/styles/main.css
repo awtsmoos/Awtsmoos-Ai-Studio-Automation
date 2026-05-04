@@ -1,0 +1,21 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE GATHERING OF THE SPARKS
+ * 
+ * Just as the soul gathers all the senses into a single 
+ * point of awareness, this file gathers the modular 
+ * garments of our interface.
+ */
+@import url('colors.css');
+@import url('typography.css');
+@import url('sidebar.css');
+@import url('overlay.css');
+@import url('components.css');
+@import url('animations.css');
+
+/* Ensure the host page doesn't hide us with its own shifting sands */
+.settings-items-wrapper {
+    overflow: visible !important;
+}

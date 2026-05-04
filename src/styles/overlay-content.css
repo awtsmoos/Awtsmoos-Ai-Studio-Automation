@@ -1,0 +1,31 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE ALTAR OF DECREES
+ */
+.vibe-mock-grid {
+    flex: 1 !important;
+    overflow-y: auto !important;
+    margin: 24px 0 !important;
+    padding-right: 12px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+}
+
+.vibe-mock-row {
+    display: grid !important;
+    grid-template-columns: 240px 1fr 60px !important;
+    gap: 16px !important;
+    background: rgba(255, 255, 255, 0.02) !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    border: 1px solid rgba(255,255,255,0.05) !important;
+    align-items: start !important;
+}
+
+.vibe-mock-row:hover {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border-color: rgba(66, 133, 244, 0.3) !important;
+}

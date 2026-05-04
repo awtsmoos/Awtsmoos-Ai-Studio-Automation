@@ -1,0 +1,74 @@
+
+{
+  "manifest_version": 3,
+  "name": "Awtsmoos Vibe Editor Bridge",
+  "version": "1.9.0",
+  "description": "B\"H - A chariot for the Divine Will to bridge Gemini Function Calls with your file system. Now includes Relay Server templates.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://aistudio.google.com/*",
+    "http://localhost/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://aistudio.google.com/*"
+      ],
+      "js": [
+        "src/core/SpeechOfCreation.js",
+        "src/config/VibeConfiguration.js",
+        "src/state/VibeState.js",
+        "src/logic/Utils/ClipboardMalakh.js",
+        "src/logic/Relay/RelayServerBlueprint.js",
+        "src/logic/Relay/RelayDeclarations.js",
+        "src/logic/Relay/RelayClient.js",
+        "src/logic/Relay/RelayActions.js",
+        "src/logic/Bridge/MockResolver.js",
+        "src/logic/Performance/TurnPruner.js",
+        "src/logic/Observation/DivineObserver.js",
+        "src/ui/Sidebar/SidebarManifest.js",
+        "src/ui/Sidebar/SidebarEvents.js",
+        "src/ui/Overlay/OverlayManifest.js",
+        "src/ui/Overlay/OverlayGrid.js",
+        "src/ui/Overlay/RelayInfoOverlay.js",
+        "src/content-main.js"
+      ],
+      "css": [
+        "src/styles/colors.css",
+        "src/styles/typography.css",
+        "src/styles/shared/buttons.css",
+        "src/styles/shared/inputs.css",
+        "src/styles/sidebar/root.css",
+        "src/styles/sidebar/elements.css",
+        "src/styles/overlay/sanctuary.css",
+        "src/styles/overlay/header.css",
+        "src/styles/overlay/grid.css",
+        "src/styles/overlay/footer.css",
+        "src/styles/overlay/rows.css",
+        "src/styles/animations.css"
+      ]
+    },
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/editor-content.js"
+      ],
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "B\"H Awtsmoos Bridge"
+  }
+}

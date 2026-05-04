@@ -1,0 +1,40 @@
+
+/**
+ * B"H
+ */
+
+.vibe-btn-primary {
+    background: linear-gradient(135deg, #4285f4, #6200ea) !important;
+    color: #fff !important;
+    border: none !important;
+    padding: 10px 15px !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    transition: all 0.2s ease !important;
+}
+
+.vibe-btn-primary:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}
+
+.vibe-btn-secondary {
+    background: #222 !important;
+    color: var(--awtsmoos-holy-green) !important;
+    border: 1px solid var(--awtsmoos-holy-green) !important;
+    padding: 6px 10px !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    font-size: 10px !important;
+    margin-top: 10px !important;
+    text-align: center !important;
+}
+
+.vibe-btn-secondary:hover {
+    background: var(--awtsmoos-holy-green) !important;
+    color: #000 !important;
+}

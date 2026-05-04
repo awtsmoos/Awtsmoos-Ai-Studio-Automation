@@ -1,0 +1,42 @@
+
+/* B"H */
+.vibe-status-line {
+    font-size: 11px;
+    margin-bottom: 15px;
+    color: #888;
+}
+
+.vibe-status-revealed {
+    color: var(--awtsmoos-holy-green);
+}
+
+.vibe-mini-console {
+    margin-top: 15px;
+    background: #000;
+    border: 1px solid #222;
+    padding: 8px;
+    height: 120px;
+    min-height: 120px;
+    max-height: 120px;
+    overflow-y: auto;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 10px;
+    color: #0f0;
+    border-radius: 6px;
+    
+    /* Contains the scroll bar of the void entirely inside this block */
+    box-sizing: border-box;
+}
+
+.vibe-mini-console::-webkit-scrollbar {
+    width: 6px !important;
+}
+
+.vibe-mini-console::-webkit-scrollbar-track {
+    background: #111 !important;
+}
+
+.vibe-mini-console::-webkit-scrollbar-thumb {
+    background: #333 !important;
+    border-radius: 3px !important;
+}

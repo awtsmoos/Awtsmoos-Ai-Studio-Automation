@@ -1,0 +1,19 @@
+
+/* B"H */
+.vibe-typography-base {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.vibe-header-text {
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--awtsmoos-glow);
+  text-shadow: 0 0 10px rgba(66, 133, 244, 0.3);
+}
+
+.vibe-code-text {
+  font-family: 'Cascadia Code', 'Fira Code', monospace;
+  color: var(--awtsmoos-holy-green);
+}

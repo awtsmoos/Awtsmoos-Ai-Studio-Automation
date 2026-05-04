@@ -1,0 +1,23 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE VOID OF PREPARATION
+ * 
+ * To manifest the truth, one must first clear away the 
+ * false assumptions of the host page.
+ */
+.vibe-sidebar-root, 
+.vibe-overlay,
+.vibe-overlay * {
+    all: revert; /* Restore the natural state of things */
+    box-sizing: border-box !important;
+    margin: 0;
+    padding: 0;
+}
+
+.vibe-sidebar-root div,
+.vibe-sidebar-root button,
+.vibe-sidebar-root span {
+    font-family: 'Segoe UI', Roboto, sans-serif !important;
+}

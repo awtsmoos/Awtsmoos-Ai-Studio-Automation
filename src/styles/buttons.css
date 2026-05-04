@@ -1,0 +1,56 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE ACT OF CREATION
+ */
+.vibe-btn-primary {
+    background: linear-gradient(135deg, var(--awtsmoos-glow), var(--awtsmoos-royal-purple)) !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 12px 20px !important;
+    border-radius: 10px !important;
+    font-weight: 800 !important;
+    font-size: 13px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1.5px !important;
+    cursor: pointer !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3) !important;
+}
+
+.vibe-btn-primary:hover {
+    transform: translateY(-2px) scale(1.02) !important;
+    filter: brightness(1.2) !important;
+    box-shadow: 0 6px 20px rgba(66, 133, 244, 0.4) !important;
+}
+
+.vibe-btn-secondary {
+    background: #111 !important;
+    color: var(--awtsmoos-holy-green) !important;
+    border: 1px solid var(--awtsmoos-holy-green) !important;
+    padding: 8px 12px !important;
+    border-radius: 8px !important;
+    font-size: 11px !important;
+    cursor: pointer !important;
+    transition: 0.2s !important;
+}
+
+.vibe-btn-secondary:hover {
+    background: var(--awtsmoos-holy-green) !important;
+    color: #000 !important;
+}
+
+.vibe-delete-btn {
+    background: transparent !important;
+    color: var(--awtsmoos-gevurah-red) !important;
+    border: 1px solid var(--awtsmoos-gevurah-red) !important;
+    border-radius: 50% !important;
+    width: 32px !important;
+    height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    font-weight: bold !important;
+}

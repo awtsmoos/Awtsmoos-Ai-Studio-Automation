@@ -1,0 +1,64 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE HARMONY OF THE CELL
+ */
+
+.vibe-mock-row {
+    display: flex !important;
+    gap: 15px !important;
+    background: rgba(255, 255, 255, 0.02) !important;
+    padding: 16px !important;
+    border-radius: 12px !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    align-items: flex-start !important;
+    transition: background 0.3s !important;
+}
+
+.vibe-mock-row:hover {
+    background: rgba(255, 255, 255, 0.04) !important;
+}
+
+.mock-key {
+    flex: 0 0 200px !important;
+    background: #000 !important;
+    height: 36px !important;
+    padding: 0 12px !important;
+    font-weight: 700 !important;
+    font-size: 13px !important;
+}
+
+.mock-val {
+    flex: 1 1 auto !important;
+    min-height: 36px !important;
+    height: 36px !important; /* Compact by default */
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+    background: #000 !important;
+    transition: height 0.3s ease !important;
+}
+
+.mock-val:focus {
+    height: 150px !important; /* Expand on focus to reveal more light */
+}
+
+.vibe-delete-btn {
+    flex: 0 0 32px !important;
+    height: 32px !important;
+    background: rgba(255, 23, 68, 0.05) !important;
+    border: 1px solid rgba(255, 23, 68, 0.2) !important;
+    color: var(--awtsmoos-gevurah-red) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.2s !important;
+}
+
+.vibe-delete-btn:hover {
+    background: var(--awtsmoos-gevurah-red) !important;
+    color: white !important;
+    transform: rotate(90deg) !important;
+}

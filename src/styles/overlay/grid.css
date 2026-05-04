@@ -1,0 +1,42 @@
+
+/**
+ * B"H
+ * 
+ * CHAPTER: THE EXPANSION OF THE SPACE
+ * 
+ * "For the place whereon thou standest is holy ground."
+ * The mock grid is where the work is done. It has been 
+ * granted the power of 'Flex-Grow', meaning it will 
+ * stretch to fill the void, and its internal scroll 
+ * will allow for infinite decrees without breaking the vessel.
+ */
+
+.vibe-mock-grid {
+    flex: 1 1 auto !important;
+    overflow-y: auto !important;
+    padding: 25px 30px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    background: transparent !important;
+}
+
+/* Enhancing the experience of the scroll */
+.vibe-mock-grid::-webkit-scrollbar {
+    width: 8px !important;
+}
+
+.vibe-mock-grid::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+.vibe-mock-grid::-webkit-scrollbar-thumb {
+    background: #222 !important;
+    border-radius: 4px !important;
+    border: 2px solid transparent !important;
+    background-clip: padding-box !important;
+}
+
+.vibe-mock-grid::-webkit-scrollbar-thumb:hover {
+    background-color: var(--awtsmoos-glow) !important;
+}
